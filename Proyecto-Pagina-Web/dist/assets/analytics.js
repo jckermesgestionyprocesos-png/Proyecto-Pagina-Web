@@ -49,5 +49,6 @@
      else if(a.href.startsWith('https://www.instagram.com/kermesgestionyprocesos/'))channel='instagram';
      else if(a.href.startsWith('mailto:'))channel='email';
      if(channel)gtag('event','contact_click',{contact_channel:channel,content_page:location.pathname});
+     if(a.hasAttribute('data-meeting-request'))gtag('event','meeting_request_click',{contact_channel:'whatsapp',content_page:location.pathname});
   });
 })();
