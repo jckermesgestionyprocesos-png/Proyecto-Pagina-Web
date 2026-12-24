@@ -1,10 +1,10 @@
 # KERMES Gestión & Procesos
 
-Sitio público de consultoría empresarial de Monteros, Tucumán. Versión SEO local V2.2, publicada el 23/12/2026 en el proyecto institucional de Cloudflare Pages.
+Sitio público de consultoría empresarial de Monteros, Tucumán. Versión SEO local V2.3, publicada el 24/12/2026 en el proyecto institucional de Cloudflare Pages.
 
 - Sitio institucional: https://www.kermesgestionyprocesos.com.ar/
 - Alojamiento de producción: https://kermesgestionyprocesos.pages.dev/
-- Despliegue V2.2: https://6236be22.kermesgestionyprocesos.pages.dev/
+- Despliegue V2.3: https://2098b8a1.kermesgestionyprocesos.pages.dev/
 - Facebook: https://www.facebook.com/kermesgestionyprocesos/
 - Instagram: https://www.instagram.com/kermesgestionyprocesos/
 
@@ -16,3 +16,5 @@ Publicar todos los archivos contenidos en `dist/` al proyecto Pages instituciona
 
 ## Historial
 La copia original de octubre está conservada en Git. V2.1 agregó SEO local y contactos WhatsApp; V2.2 agregó los enlaces a las redes oficiales en contacto y pie de todas las páginas, más la propiedad sameAs de Organization en los datos estructurados.
+
+V2.3 incorpora Google Analytics opcional, con consentimiento previo, sin seguimiento publicitario y con medición de clics de contacto exclusivamente en el dominio institucional.
