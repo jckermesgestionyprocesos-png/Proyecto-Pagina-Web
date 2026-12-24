@@ -1,23 +1,18 @@
 # KERMES Gestión & Procesos
 
-Copia del proyecto original de Sites recuperada el 5 de octubre de 2026.
+Sitio público de consultoría empresarial de Monteros, Tucumán. Versión SEO local V2.2, publicada el 23/12/2026 en el proyecto institucional de Cloudflare Pages.
+
+- Sitio institucional: https://www.kermesgestionyprocesos.com.ar/
+- Alojamiento de producción: https://kermesgestionyprocesos.pages.dev/
+- Despliegue V2.2: https://6236be22.kermesgestionyprocesos.pages.dev/
+- Facebook: https://www.facebook.com/kermesgestionyprocesos/
+- Instagram: https://www.instagram.com/kermesgestionyprocesos/
 
 ## Archivos
-- dist/index.html: página completa, estilos CSS y JavaScript del menú.
-- dist/assets/: cuatro imágenes originales de marca.
-- .openai/hosting.json: configuración original de Sites (sin credenciales).
+`dist/` es el directorio público estático: seis páginas, imágenes, CSS, JavaScript, favicon, robots.txt y sitemap.xml. No incluye credenciales ni datos de clientes. Se recomienda servir este directorio con HTTP local (por ejemplo `python -m http.server 8000 --directory dist`) porque las rutas son absolutas.
 
-## Vista local
-Abrir dist/index.html en un navegador. No requiere instalación ni compilación.
-Para publicar en otro alojamiento estático, usar dist como directorio público.
+## Publicación
+Publicar todos los archivos contenidos en `dist/` al proyecto Pages institucional existente. La versión anterior permanece en el historial de Git y Cloudflare. El dominio personalizado está pendiente de activación y se verifica por separado.
 
-## Autenticación
-El código del sitio no implementa inicio de sesión, usuarios, contraseñas, cookies de sesión ni tokens. Su JavaScript controla el menú de navegación. El contacto usa enlaces mailto y abre el cliente de correo del visitante.
-
-La configuración consultada en Sites aplica acceso restringido al propietario y a un visitante autorizado. Ese control pertenece a la plataforma de alojamiento y no se transfiere al copiar estos archivos a GitHub u otro servidor. No se incluyen credenciales ni tokens de la plataforma.
-
-## Procedencia
-Sitio: https://juan-carlos-kermes-consultoria.juancarloskermes.chatgpt.site/
-Commit de origen: 95dc9a8137e6a560f3362cdbde6c4c12501a6791
-
-Esta copia mantiene los archivos originales sin modificar su contenido. Se añadió este README como guía. La carga automática en GitHub fue rechazada por falta de permisos de la integración; este ZIP no implica que el repositorio se haya actualizado.
+## Historial
+La copia original de octubre está conservada en Git. V2.1 agregó SEO local y contactos WhatsApp; V2.2 agregó los enlaces a las redes oficiales en contacto y pie de todas las páginas, más la propiedad sameAs de Organization en los datos estructurados.
