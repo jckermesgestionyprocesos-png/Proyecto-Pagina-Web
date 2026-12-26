@@ -1,6 +1,6 @@
 # KERMES Gestión & Procesos
 
-Sitio público de consultoría para pymes de Tucumán y la región, con base en Monteros. Versión SEO V2.6, preparada el 26/12/2026.
+Sitio público de consultoría para pymes de Tucumán y la región, con base en Monteros. Versión SEO V2.7, preparada el 26/12/2026.
 
 - Sitio institucional: https://www.kermesgestionyprocesos.com.ar/
 - Alojamiento de producción: https://kermesgestionyprocesos.pages.dev/
@@ -26,3 +26,5 @@ V2.4 incluye solicitud de reunión vía WhatsApp con texto predefinido; la coord
 V2.5 elimina la restricción geográfica de los títulos y la portada, manteniendo Monteros como base real de contacto y alcance regional de atención.
 
 V2.6 precisa el alcance del asesoramiento en inteligencia artificial y automatización: identificación de oportunidades, evaluación y acompañamiento de implementación desde la gestión de procesos, sin ofrecer desarrollo técnico ni programación propia. La guía independiente continúa retirada.
+
+V2.7 precisa la formación en Global Academy, con certificación UTN anunciada por la institución al aprobar. La Facultad Regional emisora no está confirmada.
