@@ -28,3 +28,5 @@ V2.5 elimina la restricción geográfica de los títulos y la portada, mantenien
 V2.6 precisa el alcance del asesoramiento en inteligencia artificial y automatización: identificación de oportunidades, evaluación y acompañamiento de implementación desde la gestión de procesos, sin ofrecer desarrollo técnico ni programación propia. La guía independiente continúa retirada.
 
 V2.7 precisa la formación en Global Academy, con certificación UTN anunciada por la institución al aprobar. La Facultad Regional emisora no está confirmada.
+
+V2.8 añade la política de privacidad de Gestión del Talento, aprobada por Dirección el 27/12/2026, accesible desde el pie de página e independiente de la analítica. No habilita recepción real ni cambia los servicios o el sitemap.
